@@ -1,0 +1,14 @@
+services:
+  shazoo-parser:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_PATH: /app/data/shazoo.db
+    volumes:
+      - shazoo_data:/app/data
+    init: true
+
+volumes:
+  shazoo_data:

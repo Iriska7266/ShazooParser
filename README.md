@@ -46,3 +46,5 @@ python -m pytest
 ```
 
 Тесты покрывают разбор Atom, очистку краткого текста, первичную синхронизацию SQLite, дедупликацию и форматирование сводки.
+
+Инструкции по развёртыванию на Linux через systemd или Docker Compose находятся в [SERVER_DEPLOYMENT.md](SERVER_DEPLOYMENT.md).
